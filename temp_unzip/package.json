@@ -1,0 +1,19 @@
+{
+  "name": "school-management-system",
+  "version": "1.0.0",
+  "description": "A comprehensive School Management System for managing student records",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "keywords": ["school", "management", "student", "system"],
+  "author": "School Management Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5"
+  }
+}

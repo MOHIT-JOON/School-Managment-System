@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Management System - Login</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-box">
+      <div class="school-logo">
+        <div class="logo-icon">🎓</div>
+        <h1>School Management System</h1>
+        <p>Student & Admin Portal</p>
+      </div>
+
+      <!-- Login Selection Screen -->
+      <div id="selectionScreen" class="screen active">
+        <h2>Welcome Back!</h2>
+        <p>Please select your login type to continue</p>
+        
+        <div class="role-selection">
+          <button class="role-btn admin-btn" onclick="showAdminLogin()">
+            <div class="role-icon">👨‍💼</div>
+            <div class="role-text">
+              <div class="role-title">Administrator</div>
+              <div class="role-desc">Manage students and applications</div>
+            </div>
+            <div class="role-arrow">→</div>
+          </button>
+
+          <button class="role-btn student-btn" onclick="showStudentLogin()">
+            <div class="role-icon">👨‍🎓</div>
+            <div class="role-text">
+              <div class="role-title">Student</div>
+              <div class="role-desc">View profiles and apply for activities</div>
+            </div>
+            <div class="role-arrow">→</div>
+          </button>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Demo Credentials:</strong></p>
+          <p>Admin: <code>admin</code> / <code>admin123</code></p>
+        </div>
+      </div>
+
+      <!-- Admin Login Screen -->
+      <div id="adminLoginScreen" class="screen">
+        <button class="back-btn" onclick="backToSelection()">← Back</button>
+        <h2>Administrator Login</h2>
+        <p>Enter your credentials to access the admin panel</p>
+        
+        <form id="adminLoginForm" onsubmit="handleAdminLogin(event)">
+          <div class="form-group">
+            <label for="adminUsername">Username</label>
+            <input type="text" id="adminUsername" placeholder="Enter username" required>
+          </div>
+
+          <div class="form-group">
+            <label for="adminPassword">Password</label>
+            <input type="password" id="adminPassword" placeholder="Enter password" required>
+          </div>
+
+          <button type="submit" class="btn btn-login">
+            <span class="btn-text">Login as Administrator</span>
+            <span class="btn-icon">→</span>
+          </button>
+        </form>
+
+        <div class="form-footer">
+          <p>Default credentials: admin / admin123</p>
+        </div>
+      </div>
+
+      <!-- Student Login Screen -->
+      <div id="studentLoginScreen" class="screen">
+        <button class="back-btn" onclick="backToSelection()">← Back</button>
+        <h2>Student Login</h2>
+        <p>Enter your credentials to access your student portal</p>
+        
+        <form id="studentLoginForm" onsubmit="handleStudentLogin(event)">
+          <div class="form-group">
+            <label for="studentUsername">Username</label>
+            <input type="text" id="studentUsername" placeholder="Enter username" required>
+          </div>
+
+          <div class="form-group">
+            <label for="studentPassword">Password</label>
+            <input type="password" id="studentPassword" placeholder="Enter password" required>
+          </div>
+
+          <button type="submit" class="btn btn-login">
+            <span class="btn-text">Login as Student</span>
+            <span class="btn-icon">→</span>
+          </button>
+        </form>
+
+        <div class="form-footer">
+          <p>Don't have an account? Ask your administrator to register you.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Message Alert -->
+    <div id="alertMessage" class="alert" style="display: none;"></div>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

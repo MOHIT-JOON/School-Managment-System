@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-brand">
+        <h1>🎓 School Management System</h1>
+      </div>
+      <div class="nav-menu">
+        <button class="nav-btn active" onclick="showSection('dashboard')">Dashboard</button>
+        <button class="nav-btn" onclick="showSection('students')">Students</button>
+        <a class="nav-btn" href="/login.html#admin">Admin Login</a>
+        <a class="nav-btn" href="/login.html#student">Student Login</a>
+      </div>
+    </div>
+  </nav>
+                                                
+  <div class="container main-content">
+    <!-- Dashboard Section -->
+    <section id="dashboard-section" class="section active">
+      <h2>Dashboard</h2>
+      <div class="dashboard-grid" id="statistics">
+        <!-- Statistics will be loaded here -->
+      </div>
+      
+      <div class="dashboard-actions">
+        <!-- Public dashboard: Add student is restricted to administrators -->
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Success Message -->
+  <div id="successMessage" class="alert alert-success" style="display: none;"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
